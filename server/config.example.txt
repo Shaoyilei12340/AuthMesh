@@ -1,0 +1,6 @@
+# AuthMesh server config example
+listen_addr=127.0.0.1:9991
+subscription=<example-subscription>
+reserved_info=Welcome to AuthMesh System. Authorized.
+server_signing_seed=replace-with-32-byte-ed25519-seed-hex
+user=alice:replace-with-client-ed25519-public-key-hex

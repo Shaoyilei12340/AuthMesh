@@ -1,0 +1,5 @@
+- Keep edits minimal and focused on the requested behavior.
+- Prefer the existing project structure: Go server under `server/` and Rust CLI under `client/`.
+- Use the custom TCP protocol defined in `README.md` for all encrypted application messages.
+- Update the README when the build or run workflow changes.
+- Keep examples lightweight and runnable without external services or databases.

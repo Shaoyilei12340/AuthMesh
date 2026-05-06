@@ -1,0 +1,5 @@
+# Rust client config example
+addr=127.0.0.1:9991
+identity=alice
+private_key=replace-with-32-byte-ed25519-seed-hex
+server_public_key=replace-with-server-ed25519-public-key-hex

@@ -1,0 +1,20 @@
+# Go
+server/sg-server
+server/*.exe
+server/*.test
+
+# Rust
+client/target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config files
+server/config.txt
+client_rs/config.txt
+client_cpp/config.txt
+
+# Legacy local secrets
+server/users.json
+client/key.txt
